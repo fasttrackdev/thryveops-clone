@@ -1,0 +1,4 @@
+.env
+ca-certificate.crt
+uvicorn.log
+venv/

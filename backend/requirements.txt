@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+qdrant-client
+python-dotenv
+sentence-transformers
+qdrant-client
+openai
+aiomysql
+PyMySQL
+python-jose[cryptography]
+pytest
+email-validator
